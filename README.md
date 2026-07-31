@@ -1,15 +1,12 @@
 # Hi, I'm Danil 👋
 
-Backend Engineer with 4+ years of commercial experience developing backend services in Go.
+Backend Engineer with 4+ years of commercial experience building backend services in Go.
 
-## 🚀 About Me
+I enjoy designing scalable microservices, distributed systems, and reliable backend applications.
 
-- 💻 Backend Engineer specializing in Go
-- 🏗️ Building microservices and distributed systems
-- ⚡ Interested in high-performance backend development
-- 📚 Currently improving my knowledge of system design and distributed architectures
+---
 
-## 🛠️ Tech Stack
+## 🚀 Tech Stack
 
 - Go
 - PostgreSQL
@@ -23,11 +20,17 @@ Backend Engineer with 4+ years of commercial experience developing backend servi
 - Prometheus
 - Grafana
 
-## 📌 Featured Projects
+---
 
-Coming soon...
+## 🌱 Currently Learning
 
-## 📫 Contacts
+- Distributed Systems
+- System Design
+- Performance Optimization
+
+---
+
+## 📫 Contact
 
 - LinkedIn: https://linkedin.com/in/vertinofff
 - Telegram: https://t.me/vertinofff
